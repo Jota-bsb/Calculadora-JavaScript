@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação 02</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="titulo">Calculadora</h1>
+        <p class="paragrafo">Calculadora simples com operações básicas</p> 
+        <div class="calculadora">
+            <input type="text" class="display" disabled id="display">
+        
+
+            <button onclick="adicionarValor('7')">7</button>
+            <button onclick="adicionarValor('8')">8</button>
+            <button onclick="adicionarValor('9')">9</button>
+
+            <button class="func" onclick="apagarUltimo()">⌫</button>
+            <button class="func" onclick="limpar()">AC</button>
+        
+            <button onclick="adicionarValor('4')">4</button>
+            <button onclick="adicionarValor('5')">5</button>
+            <button onclick="adicionarValor('6')">6</button>
+ 
+            <button class="func" onclick="adicionarValor('+')">+</button>
+            <button class="func" onclick="adicionarValor('*')">×</button>
+
+            <button onclick="adicionarValor('1')">1</button>
+            <button onclick="adicionarValor('2')">2</button>
+            <button onclick="adicionarValor('3')">3</button>
+        
+            <button class="func" onclick="adicionarValor('-')">−</button>
+            <button class="igual" onclick="calcularResultado()">=</button>
+            <button class="zero" onclick="adicionarValor('0')">0</button>
+            <button onclick="adicionarValor('.')">.</button>
+            <button class="func" onclick="adicionarValor('/')">÷</button>
+
+        </div>
+    </div>
+    <script src="JS/scripts.js"></script>
+</body>
+</html>
